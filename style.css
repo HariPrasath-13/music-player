@@ -1,0 +1,139 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body Layout */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  gap: 40px;
+}
+
+/* Music Player */
+.player {
+  background: #111;
+  width: 300px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.cover {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.title {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.artist {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 5px;
+  background: #333;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.progress {
+  width: 40%;
+  height: 100%;
+  background: #1db954;
+  border-radius: 5px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.controls .play {
+  font-size: 30px;
+  color: #1db954;
+}
+
+/* Music Library */
+.library h1 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.music-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.card-content p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.playlist-tag {
+  display: inline-block;
+  background: #007bff;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 8px;
+}
